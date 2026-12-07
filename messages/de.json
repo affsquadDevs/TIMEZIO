@@ -270,9 +270,8 @@
       ],
       "articleH2": "Mehrere Städte auf einmal vergleichen",
       "articleParagraphs": [
-        "Füge bis zu sechs Städte hinzu, und Timezio stellt ihre aktuellen Ortszeiten in einer einzigen Ansicht nebeneinander. Wähle eine als „Basis“, und jede andere Stadt zeigt ihre Differenz relativ dazu, sodass du Fragen wie „Wenn es in Berlin 9:00 Uhr ist, wie spät ist es dann in New York und Singapur?“ auf einen Blick beantworten kannst. Die Versätze werden aus den offiziellen IANA-Daten berechnet und in Echtzeit aktualisiert, einschließlich der Ein-Stunden-Verschiebungen, die auftreten, wenn eine Region in die Sommerzeit eintritt oder sie verlässt.",
-        "Vergleichen ist am nützlichsten, wenn die Differenz nicht offensichtlich ist. Viele Länderpaare liegen einen Bruchteil einer Stunde auseinander, und mehrere stellen ihre Uhren an unterschiedlichen Wochenenden um, sodass der Abstand zwischen zwei Städten in einem Monat neun und im nächsten zehn Stunden betragen kann. Die Städte nebeneinander aufzureihen, fängt diese Sonderfälle ab, bevor sie zu einem verpassten Anruf werden. Für ein Datum in der Zukunft ändere das Datum, und der Vergleich wird mit den korrekten DST-Regeln für diesen Tag neu berechnet.",
-        "Wenn du die Differenz bestätigt hast, kopiere den Teilen-Link, um deinem Team den genauen Vergleich zu senden, oder übertrage dieselbe Gruppe von Städten in den Planer, um ein Meeting-Zeitfenster zu finden, das für alle passt."
+        "Füge bis zu sechs Städte hinzu und wähle eine Referenzstadt. Die Tabelle zeigt aktuelle Ortszeiten, UTC-Abweichungen und die Differenz zur Referenz.",
+        "Über den Kopierlink teilst du die Städte und die Referenz. Wähle für künftige Termine das Datum im Meeting-Planer."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Finde eine Zeit, die für alle passt",
       "articleParagraphs": [
-        "Füge jeden Teilnehmer nach Stadt hinzu, lege seine Arbeitszeiten fest, und der Planer überlagert jeden Zeitplan, um die Fenster aufzudecken, in denen alle verfügbar sind. Statt Versätze im Kopf zu jonglieren, erhältst du eine geordnete Liste von Zeitfenstern, die in den Arbeitstag jeder Person fallen, wobei frühe Morgen- und späte Nachtzeiten herabgestuft werden, damit niemand ein Gespräch um 6 Uhr morgens annehmen muss. Jede Berechnung ist sommerzeitbewusst, sodass ein Zeitfenster, das diese Woche passt, auch nach einer Uhrumstellung in einer Region noch passt.",
-        "Der Planer ist für verteilte Teams, Kundengespräche über Kontinente hinweg und das Wiedersehen mit Freunden oder Familie im Ausland gemacht. Lege eine Meeting-Dauer fest, wähle ein Datum und passe die Stunden jedes Teilnehmers an, falls er in einer ungewöhnlichen Schicht arbeitet. Du kannst die Suche auch erweitern, wenn es keine saubere Überschneidung gibt – eine häufige Situation für Paare, die zehn oder mehr Stunden auseinanderliegen, bei denen jemand ein Randzeitfenster nehmen muss. Für Google-Calendar-Einladungen und Meet-Links verbinde dein Konto im Planer und bestätige ein Zeitfenster.",
-        "Du kennst die beiden Städte bereits? Die vorgefertigten Seiten für die beste Meeting-Zeit zeigen die Überschneidung für beliebte Paare ganz ohne Einrichtung."
+        "Erstelle eine Sitzung im Meeting-Planer und füge jede Stadt über die Schnellauswahl hinzu. Prüfe ihre Arbeitszeiten und stelle Datum und Dauer ein. Prüfe ihre Arbeitszeiten und stelle Datum und Dauer ein. Die automatische Suche zeigt gemeinsame Zeitfenster.",
+        "Wechsle für eine vorgeschlagene Uhrzeit zur manuellen Auswahl. Prüfe bei Terminen rund um eine Zeitumstellung die Ortszeiten für jedes Datum.",
+        "Wenn kein Termin passt, überprüfe Datum, Dauer und Arbeitszeiten. Prüfe vor dem Versenden einer Einladung auch das örtliche Datum aller Teilnehmenden."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Beliebte Zeitzonenkonverter",
-      "intro1": "Ein Zeitzonenkonverter beantwortet eine täuschend knifflige Frage: Wenn es an einem Ort eine bestimmte Zeit ist, wie spät ist es dann woanders? Der Haken ist, dass der Abstand zwischen zwei Zonen nicht festgelegt ist. Die Sommerzeit verschiebt ihn um eine Stunde, die beiden Regionen stellen ihre Uhren oft an unterschiedlichen Wochenenden um, und manche Zonen liegen einen Bruchteil einer Stunde auseinander. Jeder Konverter unten verwendet die offiziellen IANA-Daten, sodass das Ergebnis an jedem Datum korrekt ist – auch in den Wochen rund um eine Uhrumstellung, in denen manuelles Rechnen meist schiefgeht.",
-      "intro2": "Jede Konverter-Seite enthält eine vollständige Stunde-für-Stunde-Tabelle für den aktuellen Tag, den Live-Versatz zwischen den beiden Zonen und Hinweise darauf, welche Seite die Sommerzeit beachtet. Möchtest du eine Stadt statt einer Abkürzung prüfen? Durchstöbere die <world>Weltzeituhr</world> oder springe zu <compare>Vergleichen</compare>, um mehr als zwei Orte gleichzeitig nebeneinanderzustellen.",
+      "intro1": "Jede Tabelle zeigt Beispielzeiten im Drei-Stunden-Abstand für das aktuelle Datum der Ausgangszone. Hinweise auf den nächsten oder vorherigen Tag zeigen an, wann sich das Datum ändert.",
+      "intro2": "Die <world>Weltuhr</world> zeigt die aktuelle Zeit einer Stadt. Unter <compare>Vergleichen</compare> stehen mehrere Ortszeiten nebeneinander. Wähle im <planner>Meeting-Planer</planner> ein anderes Datum.",
       "listHeading": "Konverter"
     },
     "timeHub": {
@@ -364,7 +363,7 @@
       "tableHeading": "Umrechnungstabelle {from} → {to}",
       "dayNext": "nächster Tag",
       "dayPrev": "vorheriger Tag",
-      "crosslinks": "Brauchen Sie ein bestimmtes Datum oder ein anderes Paar? Nutzen Sie den interaktiven Globus und den Tab <compare>Vergleichen</compare>, um jeden beliebigen Zeitpunkt anzuzeigen, auch zukünftige Daten, die eine Sommerzeitgrenze überschreiten. Um einen Anruf zwischen diesen Zonen zu planen, probieren Sie den <planner>Meeting-Planer</planner> aus.",
+      "crosslinks": "Vergleiche aktuelle Ortszeiten unter <compare>Vergleichen</compare>. Wähle für einen künftigen Termin im <planner>Meeting-Planer</planner> das Datum und prüfe die Ortszeit und das örtliche Datum.",
       "relatedHeading": "Verwandte Umrechner",
       "wpDesc": "{from} in {to} umrechnen. {summary}",
       "faq1q": "Wie groß ist der Zeitunterschied zwischen {from} und {to}?",
@@ -1204,7 +1203,10 @@
       "heading": "Zeitzonen-Umrechner",
       "description": "Erkunden und konvertieren Sie Zeitzonen auf einem interaktiven Globus, prüfen Sie Ortszeiten und finden Sie Überschneidungen für Meetings. Vollständig DST-fähig und gestützt auf offizielle IANA-Daten.",
       "compareCta": "Zeitzonen vergleichen",
-      "plannerCta": "Meeting planen"
+      "plannerCta": "Meeting planen",
+      "guideHeading": "Aktuelle und künftige Ortszeiten prüfen",
+      "guideLive": "Suche eine Stadt oder wähle einen Ort auf dem Globus. Unter Vergleichen stehen mehrere aktuelle Ortszeiten nebeneinander. Die Umrechnungstabellen zeigen Beispielzeiten für das aktuelle Datum der Ausgangszone und markieren einen Tageswechsel.",
+      "guideDate": "Erstelle eine Sitzung im Meeting-Planer und füge jede Stadt über die Schnellauswahl hinzu. Wähle das Datum und gib die Uhrzeit im manuellen Modus für die Ausgangsstadt ein. Um 20:00 Uhr am 15. Januar 2026 in New York ist es in Tokio 10:00 Uhr am 16. Januar."
     },
     "tabBar": {
       "explore": "Erkunden",

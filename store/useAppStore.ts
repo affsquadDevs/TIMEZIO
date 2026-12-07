@@ -32,7 +32,7 @@ type AppState = {
   setTheme: (theme: 'light' | 'dark') => void;
 
   upsertLocation: (loc: Location) => void;
-  pickLocationFromLatLng: (lat: number, lng: number, source: LocationSource, label?: string) => Location;
+  pickLocationFromLatLng: (lat: number, lng: number, source: LocationSource, label?: string, timezone?: string) => Location;
   selectLocation: (id: string | null) => void;
   requestFocus: (target: FocusTarget) => void;
 
@@ -106,8 +106,8 @@ export const useAppStore = create<AppState>()(
           },
         })),
 
-      pickLocationFromLatLng: (lat, lng, source, label) => {
-        const tz = tzLookup(lat, lng);
+      pickLocationFromLatLng: (lat, lng, source, label, timezone) => {
+        const tz = timezone ?? tzLookup(lat, lng);
         const loc: Location = {
           id: makeId('loc'),
           label: label ?? `${lat.toFixed(4)}, ${lng.toFixed(4)}`,

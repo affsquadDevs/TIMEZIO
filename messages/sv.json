@@ -270,9 +270,8 @@
       ],
       "articleH2": "Jämför flera städer samtidigt",
       "articleParagraphs": [
-        "Lägg till upp till sex städer så ställer Timezio upp deras aktuella lokala tider i en enda vy. Välj en som ”bas” och varje annan stad visar sin skillnad i förhållande till den, så att du med en blick kan svara på frågor som ”när klockan är 09:00 i Berlin, vad är den då i New York och Singapore?” Offseten beräknas utifrån officiella IANA-data och uppdateras i realtid, inklusive entimmesförskjutningarna som sker när en region går in i eller ut ur sommartid.",
-        "Att jämföra är mest användbart när skillnaden inte är uppenbar. Många landspar ligger ett brutet antal timmar isär, och flera ställer om sina klockor olika helger, så glappet mellan två städer kan vara nio timmar en månad och tio nästa. Att ställa upp städerna sida vid sida fångar de gränsfallen innan de blir ett missat samtal. För ett datum i framtiden, ändra datumet så räknas jämförelsen om med korrekta DST-regler för den dagen.",
-        "När du har bekräftat skillnaden kan du kopiera delningslänken för att skicka den exakta jämförelsen till ditt team, eller flytta samma uppsättning städer till Planeraren för att hitta en mötestid som fungerar för alla."
+        "Lägg till upp till sex städer och välj en referensstad. Tabellen visar aktuella klockslag, skillnader mot UTC och skillnader mot referensstaden.",
+        "Kopiera länken för att dela städerna och referensen. Välj datum i mötesplaneraren för ett framtida möte."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Hitta en tid som fungerar för alla",
       "articleParagraphs": [
-        "Lägg till varje deltagare efter stad, ställ in deras arbetstider, så lägger planeraren alla scheman ovanpå varandra för att lyfta fram de fönster när alla är tillgängliga. I stället för att jonglera offset i huvudet får du en rangordnad lista över tider som infaller inom varje persons arbetsdag, där tidiga morgnar och sena kvällar nedprioriteras så att ingen behöver ta ett samtal klockan 6 på morgonen. Varje beräkning är sommartidsanpassad, så en tid som fungerar den här veckan fungerar fortfarande efter att en region ställt om sina klockor.",
-        "Planeraren är byggd för distribuerade team, kundsamtal över kontinenter och för att hålla kontakten med vänner eller familj utomlands. Ange en möteslängd, välj ett datum och justera varje deltagares timmar om de jobbar ovanliga skift. Du kan också bredda sökningen när det inte finns någon tydlig överlappning — en vanlig situation för par som ligger tio eller fler timmar isär, där någon måste ta en kanttid. För inbjudningar i Google Calendar och Meet-länkar, anslut ditt konto i planeraren och bekräfta en tid.",
-        "Vet du redan vilka två städer det gäller? De förbyggda sidorna för bästa mötestid visar överlappningen för populära par utan någon installation."
+        "Skapa en session i mötesplaneraren och lägg till varje stad med snabbvalet. Kontrollera arbetstiderna och välj datum och möteslängd. Den automatiska sökningen visar gemensamma tider.",
+        "Använd manuellt läge för att kontrollera en föreslagen tid. För återkommande möten, kontrollera varje datum nära en omställning av klockan.",
+        "Om ingen tid passar, kontrollera datum, möteslängd och arbetstider. Kontrollera också varje deltagares lokala datum innan du skickar inbjudan."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Populära tidszonskonverterare",
-      "intro1": "En tidszonskonverterare besvarar en bedrägligt knepig fråga: när det är en viss tid på en plats, vad är klockan någon annanstans? Haken är att glappet mellan två zoner inte är fast. Sommartid förskjuter det med en timme, de två regionerna ställer ofta om sina klockor olika helger, och vissa zoner ligger ett brutet antal timmar isär. Varje konverterare nedan använder officiella IANA-data, så resultatet är korrekt vilket datum som helst — inklusive veckorna kring en klockomställning då manuell matematik vanligtvis går fel.",
-      "intro2": "Varje konverterarsida innehåller en fullständig timme-för-timme-tabell för den aktuella dagen, den aktuella offseten mellan de två zonerna och anteckningar om vilken sida som tillämpar sommartid. Behöver du kontrollera en stad i stället för en förkortning? Bläddra i <world>världsklockan</world>, eller hoppa till <compare>Jämför</compare> för att ställa upp fler än två platser samtidigt.",
+      "intro1": "Varje tabell visar exempel för var tredje timme på det aktuella datumet i ursprungszonen. Markeringar visar om resultatet hamnar föregående eller nästa dag.",
+      "intro2": "Använd <world>världsklockan</world> för en stad, <compare>Jämför</compare> för flera klockor eller <planner>mötesplaneraren</planner> för ett annat datum.",
       "listHeading": "Konverterare"
     },
     "timeHub": {
@@ -364,7 +363,7 @@
       "tableHeading": "Omvandlingstabell {from} → {to}",
       "dayNext": "nästa dag",
       "dayPrev": "föregående dag",
-      "crosslinks": "Behöver du ett specifikt datum eller ett annat par? Använd den interaktiva globen och fliken <compare>Jämför</compare> för att förhandsgranska vilket ögonblick som helst, inklusive framtida datum som passerar en sommartidsgräns. För att boka ett samtal mellan dessa zoner, prova <planner>Mötesplaneraren</planner>.",
+      "crosslinks": "Se aktuella klockslag under <compare>Jämför</compare>. Välj datum i <planner>mötesplaneraren</planner> för ett framtida möte och kontrollera både lokalt datum och klockslag.",
       "relatedHeading": "Relaterade omvandlare",
       "wpDesc": "Omvandla {from} till {to}. {summary}",
       "faq1q": "Vad är tidsskillnaden mellan {from} och {to}?",
@@ -1204,7 +1203,10 @@
       "heading": "Tidszonsomvandlare",
       "description": "Utforska och konvertera tidszoner på en interaktiv jordglob, kontrollera lokala tider och hitta överlapp för möten. Helt sommartidsmedveten och baserad på officiella IANA-data.",
       "compareCta": "Jämför tidszoner",
-      "plannerCta": "Planera ett möte"
+      "plannerCta": "Planera ett möte",
+      "guideHeading": "Se tiden nu eller på ett visst datum",
+      "guideLive": "Sök efter en stad eller välj en plats på globen. Öppna Jämför för att visa flera aktuella klockslag bredvid varandra. Omvandlingstabellerna visar exempel för dagens datum i ursprungszonen och markerar när datumet ändras.",
+      "guideDate": "Skapa en session i mötesplaneraren och lägg till varje stad med snabbvalet. Välj datum och ange tiden i ursprungsstaden i manuellt läge. När klockan är 20.00 den 15 januari 2026 i New York är den 10.00 den 16 januari i Tokyo."
     },
     "tabBar": {
       "explore": "Utforska",

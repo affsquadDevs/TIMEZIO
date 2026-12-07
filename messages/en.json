@@ -46,7 +46,7 @@
     },
     "convertHub": {
       "title": "Popular Time Zone Converters",
-      "description": "Convert time between zones instantly: PST to EST, UTC to EST, GMT to EST, CET to EST, IST to EST and more. Each converter is DST-aware and shows a full hour-by-hour table."
+      "description": "Browse conversion tables for Pacific, Eastern, Central European, India and UTC times. Each table samples the source date and identifies any change of day."
     },
     "timeHub": {
       "title": "Current Time in Major Cities Worldwide",
@@ -66,7 +66,7 @@
     },
     "convert": {
       "title": "{from} to {to} Time Converter",
-      "description": "Convert {from} to {to} instantly with a full hour-by-hour table and the live offset between the two zones — DST-aware, using official IANA time zone data."
+      "description": "Convert {from} to {to} with a table sampled every three hours, the current offset difference, and notes for conversions that cross midnight."
     },
     "meeting": {
       "title": "Best Meeting Time: {a} ↔ {b}",
@@ -254,7 +254,7 @@
       ],
       "articleH2": "How to explore the globe",
       "articleParagraphs": [
-        "The interactive 3D globe turns time zones into something you can see rather than calculate. Click any location and Timezio reads its exact latitude and longitude, looks up the matching IANA time zone, and shows the current local time, the UTC offset, and whether daylight saving time is currently in effect. Because the data comes from the official IANA time zone database, it covers the awkward cases too — half-hour offsets like India (UTC+5:30), 45-minute offsets like Nepal, and regions that change their clocks on different dates.",
+        "The interactive 3D globe turns time zones into something you can see rather than calculate. Click any location and Timezio reads its exact latitude and longitude, looks up the matching IANA time zone, and shows the current local time, the UTC offset, and whether daylight saving time is currently in effect. Because the data comes from the official IANA time zone database, it covers the awkward cases too — half-hour offsets like India (UTC+5:30), Nepal (UTC+5:45), and regions that change their clocks on different dates.",
         "Explore is the quickest way to answer “what time is it there right now?” without typing a city name. Spin the globe to a continent, click a coastline, and read the time instantly. When you want to line up several places at once, switch to Compare; when you need to find a slot that works for a team, jump to the Planner. Every view stays in sync, so a city you click here is ready to compare or schedule with one tap.",
         "Time zones are political as much as geographic — borders, exceptions, and seasonal rules all shift the clock. Seeing them on a globe makes those boundaries obvious, which is why Explore is a good starting point before you convert a specific time or book an international call."
       ]
@@ -270,9 +270,8 @@
       ],
       "articleH2": "Compare several cities at once",
       "articleParagraphs": [
-        "Add up to six cities and Timezio lines up their current local times in a single view. Pick one as the “base” and every other city shows its difference relative to it, so you can answer questions like “when it’s 9:00 AM in Berlin, what time is it in New York and Singapore?” at a glance. The offsets are calculated from official IANA data and update in real time, including the one-hour shifts that happen when a region enters or leaves daylight saving time.",
-        "Comparing is most useful when the difference isn’t obvious. Many country pairs sit a fractional number of hours apart, and several change their clocks on different weekends, so the gap between two cities can be nine hours one month and ten the next. Lining the cities up side by side catches those edge cases before they turn into a missed call. For a date in the future, change the date and the comparison recalculates with the correct DST rules for that day.",
-        "When you’ve confirmed the difference, copy the share link to send the exact comparison to your team, or move the same set of cities into the Planner to find a meeting slot that works for everyone."
+        "Search for up to six cities. Select Base on any city card, then read the Δ hours column as the difference from that city. With London as the base and Kathmandu as the other city, +5.75 means 5 hours 45 minutes ahead. That is the winter difference. When London moves to summer time, the difference drops to 4 hours 45 minutes.",
+        "All rows show the same current instant. Use Copy link to share the selected cities and base. If you are checking a future call, add those cities in the Meeting Planner, choose the date, and read each participant’s local time."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Find a time that works for everyone",
       "articleParagraphs": [
-        "Add each participant by city, set their working hours, and the planner overlays every schedule to surface the windows when everyone is available. Instead of mentally juggling offsets, you get a ranked list of slots that fall inside each person’s working day, with early-morning and late-night times de-prioritized so nobody has to take a 6 a.m. call. Every calculation is daylight-saving aware, so a slot that works this week still works after a region changes its clocks.",
-        "The planner is built for distributed teams, client calls across continents, and catching up with friends or family abroad. Set a meeting duration, choose a date, and adjust each participant’s hours if they work an unusual shift. You can also widen the search when there is no clean overlap — a common situation for pairs that are ten or more hours apart, where someone has to take an edge slot. For Google Calendar invites and Meet links, connect your account in the planner and confirm a slot.",
-        "Already know the two cities? The pre-built best-meeting-time pages show the overlap for popular pairs without any setup."
+        "Create a session in the Meeting Planner and use Quick to add each city. Check working hours and choose a date and duration. Use Auto Find Slots to look for overlap. For a time someone has already proposed, switch to manual mode and check what that time means for everyone.",
+        "In manual mode, try a 30-minute call with New York as the base and London as the second city. At 09:00 in New York on 2 March 2026, it is 14:00 in London. On 16 March at the same New York time, it is 13:00 in London because New York has already changed clocks and London has yet to change. Check each date of a recurring call near a clock change.",
+        "If no slot fits, check the selected date, duration, and working hours. Ask participants which hours they can move before widening those hours in the planner. For evening or overnight calls, check the local date under the selected time before sending an invitation."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Popular Time Zone Converters",
-      "intro1": "A time zone converter answers a deceptively tricky question: when it’s a given time in one place, what time is it somewhere else? The catch is that the gap between two zones isn’t fixed. Daylight saving time shifts it by an hour, the two regions often change their clocks on different weekends, and some zones sit a fractional number of hours apart. Each converter below uses official IANA data, so the result is correct on any date — including the weeks around a clock change when manual math usually goes wrong.",
-      "intro2": "Every converter page includes a full hour-by-hour table for the current day, the live offset between the two zones, and notes on which side observes daylight saving time. Need to check a city rather than an abbreviation? Browse the <world>world clock</world>, or jump to <compare>Compare</compare> to line up more than two places at once.",
+      "intro1": "Each table samples the source zone’s current date every three hours. A next-day or previous-day label tells you when to change the date as well as the clock time. The converter follows the local clock of each mapped zone, so a page labeled PST to EST can show summer offsets.",
+      "intro2": "Use the <world>world clock</world> for the current time in one city, <compare>Compare</compare> to line up live clocks, or the <planner>Meeting Planner</planner> for a conversion on another date.",
       "listHeading": "Converters"
     },
     "timeHub": {
@@ -358,19 +357,19 @@
       "breadcrumb": "Converters",
       "h1": "{from} to {to} Time Converter",
       "diffSummary": "{dir, select, same {{to} is currently the same time as {from}.} ahead {{to} is currently {h}h{m, plural, =0 {} other { #m}} ahead of {from}.} other {{to} is currently {h}h{m, plural, =0 {} other { #m}} behind {from}.}}",
-      "introBody": "{from} is {fromFull}; {to} is {toFull}. The table below shows the conversion for every part of the day, with daylight saving time handled automatically.",
+      "introBody": "{from} is {fromFull}; {to} is {toFull}. The table samples the source zone’s current date using its time zone rules.",
       "factDifference": "Difference",
       "diffNone": "None",
       "tableHeading": "{from} → {to} conversion table",
       "dayNext": "next day",
       "dayPrev": "previous day",
-      "crosslinks": "Need a specific date or a different pair? Use the interactive globe and the <compare>Compare</compare> tab to preview any moment, including future dates that cross a daylight saving boundary. To schedule a call between these zones, try the <planner>Meeting Planner</planner>.",
+      "crosslinks": "Use <compare>Compare</compare> to line up live clocks. For a future date, use the <planner>Meeting Planner</planner> and check the local date as well as the time.",
       "relatedHeading": "Related converters",
       "wpDesc": "Convert {from} to {to}. {summary}",
       "faq1q": "What is the time difference between {from} and {to}?",
-      "faq1a": "Right now {to} ({toFull}) is {dir, select, same {the same time as} ahead {ahead of} other {behind}} {from} ({fromFull}). The difference is {absH, plural, =0 {zero hours} one {# hour} other {# hours}} and can shift by an hour when either zone enters or leaves daylight saving time.",
+      "faq1a": "Right now {to} ({toFull}) is {dir, select, same {the same time as} ahead {ahead of} other {behind}} {from} ({fromFull}). The difference is {absH, plural, =0 {zero hours} one {# hour} other {# hours}} on the current date. Recheck the difference for another date if either zone changes its clocks.",
       "faq2q": "How do I convert {from} to {to}?",
-      "faq2a": "Add the {from} time to the offset difference. For example, {exampleFrom} {from} is {exampleTo} {to}. The full hour-by-hour table on this page lists each conversion for the current date.",
+      "faq2a": "Start with the {from} time and apply the offset difference for the date in question. On the source zone’s current date, {exampleFrom} {from} is {exampleTo} {to}. The table samples every three hours and marks any change of day.",
       "faq3q": "Does {from} or {to} use daylight saving time?",
       "faq3a": "{from} is currently {fromDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({fromOffset}), and {to} is {toDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({toOffset}). The converter uses official IANA data and adjusts automatically.",
       "faq4q": "Is this {from} to {to} converter accurate?",
@@ -1204,7 +1203,10 @@
       "heading": "Time Zone Converter",
       "description": "Explore and convert time zones on an interactive globe, check local times, and find overlaps for meetings. Fully DST-aware and powered by official IANA data.",
       "compareCta": "Compare time zones",
-      "plannerCta": "Plan a meeting"
+      "plannerCta": "Plan a meeting",
+      "guideHeading": "Find a time now or on a specific date",
+      "guideLive": "To check the time now, search for a city or select a place on the globe. Switch to Compare to put multiple live clocks side by side. The conversion tables show sample hours for the source zone’s current date and mark when the destination falls on a different day.",
+      "guideDate": "Create a session in the Meeting Planner and use Quick to add each city. Choose the date and enter the proposed time in Manual Time Pick using the source city’s time zone. Read the other city’s local date as well as its clock time. At 20:00 in New York on 15 January 2026, it is 10:00 on 16 January in Tokyo."
     },
     "tabBar": {
       "explore": "Explore",

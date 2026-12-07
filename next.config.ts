@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { locales } from "./i18n/routing";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
@@ -22,6 +23,9 @@ const nextConfig: NextConfig = {
         destination: 'https://www.timezio.com/:path*',
         permanent: true,
       },
+      // GMT and UTC use the same source zone in the converter.
+      { source: '/convert/gmt-to-est', destination: '/convert/utc-to-est', permanent: true },
+      { source: `/:locale(${locales.join('|')})/convert/gmt-to-est`, destination: '/:locale/convert/utc-to-est', permanent: true },
       // The about-timezio post duplicated /about — consolidate.
       { source: '/blog/about-timezio', destination: '/about', permanent: true },
     ];

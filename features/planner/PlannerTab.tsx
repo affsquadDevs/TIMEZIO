@@ -1532,13 +1532,13 @@ export function PlannerTab() {
                   <div className={ui.card} style={{ padding: 12, backgroundColor: 'var(--card-bg)', marginBottom: 12 }}>
                     <TimeRow
                       label={t('utcTime')}
-                      value={`${DateTime.fromISO(selectedSlot.startUtc).toFormat('HH:mm')} - ${DateTime.fromISO(selectedSlot.startUtc).plus({ minutes: planner.durationMinutes }).toFormat('HH:mm')}`}
+                      value={`${DateTime.fromISO(selectedSlot.startUtc, { zone: 'utc' }).toFormat('HH:mm')} - ${DateTime.fromISO(selectedSlot.startUtc, { zone: 'utc' }).plus({ minutes: planner.durationMinutes }).toFormat('HH:mm')}`}
                       mono
                     />
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                     {(() => {
-                      const participantsToShow = session.participants.length > 0 
+                      const participantsToShow = planner.mode === 'auto' && session.participants.length > 0
                         ? session.participants.map((bp) => ({ id: bp.name, name: bp.name, timezone: bp.timezone, location: bp.location }))
                         : participants.map((p) => ({ id: p.id, name: p.name, timezone: p.location?.tz || 'UTC', location: p.location }));
 

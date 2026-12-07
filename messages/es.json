@@ -270,9 +270,8 @@
       ],
       "articleH2": "Compara varias ciudades a la vez",
       "articleParagraphs": [
-        "Añade hasta seis ciudades y Timezio alinea sus horas locales actuales en una sola vista. Elige una como “base” y cada una de las demás ciudades mostrará su diferencia con respecto a ella, para que puedas responder de un vistazo preguntas como “cuando son las 9:00 en Berlín, ¿qué hora es en Nueva York y Singapur?”. Los desfases se calculan a partir de datos oficiales de la IANA y se actualizan en tiempo real, incluidos los cambios de una hora que se producen cuando una región entra o sale del horario de verano.",
-        "Comparar es más útil cuando la diferencia no es obvia. Muchos pares de países están separados por un número fraccionario de horas, y varios cambian sus relojes en fines de semana distintos, por lo que la diferencia entre dos ciudades puede ser de nueve horas un mes y de diez al siguiente. Alinear las ciudades una al lado de otra detecta esos casos límite antes de que se conviertan en una llamada perdida. Para una fecha futura, cambia la fecha y la comparación se recalcula con las reglas de DST correctas para ese día.",
-        "Cuando hayas confirmado la diferencia, copia el enlace para compartir y envía la comparación exacta a tu equipo, o traslada el mismo conjunto de ciudades al Planificador para encontrar un horario de reunión que funcione para todos."
+        "Añade hasta seis ciudades y elige una ciudad de referencia. La tabla muestra las horas actuales, los desfases respecto a UTC y las diferencias respecto a esa referencia.",
+        "Copia el enlace para compartir las ciudades y la referencia. Para una reunión futura, elige el día en el planificador."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Encuentra un horario que funcione para todos",
       "articleParagraphs": [
-        "Añade a cada participante por ciudad, establece sus horarios laborales y el planificador superpone todas las agendas para mostrar las ventanas en las que todos están disponibles. En lugar de hacer malabares mentales con los desfases, obtienes una lista clasificada de horarios que caen dentro de la jornada laboral de cada persona, con las horas de madrugada y de la noche relegadas para que nadie tenga que atender una llamada a las 6 de la mañana. Cada cálculo tiene en cuenta el horario de verano, así que un horario que funciona esta semana seguirá funcionando después de que una región cambie sus relojes.",
-        "El planificador está diseñado para equipos distribuidos, llamadas con clientes entre continentes y para ponerte al día con amigos o familiares en el extranjero. Establece la duración de la reunión, elige una fecha y ajusta los horarios de cada participante si trabaja en un turno inusual. También puedes ampliar la búsqueda cuando no hay una coincidencia clara — una situación habitual para pares que están separados por diez o más horas, donde alguien tiene que aceptar un horario extremo. Para invitaciones de Google Calendar y enlaces de Meet, conecta tu cuenta en el planificador y confirma un horario.",
-        "¿Ya conoces las dos ciudades? Las páginas predefinidas de mejores horarios de reunión muestran la coincidencia para los pares populares sin ninguna configuración."
+        "Crea una sesión en el planificador y añade cada ciudad con la opción rápida. Revisa el horario laboral y elige la fecha y la duración. La búsqueda automática encuentra horarios en común.",
+        "Usa el modo manual para comprobar una hora propuesta. Si la reunión es recurrente, revisa cada fecha cercana a un cambio de hora.",
+        "Si no aparece un horario adecuado, comprueba la fecha, la duración y los horarios. Antes de enviar la invitación, revisa también la fecha local de cada participante."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Conversores de zonas horarias populares",
-      "intro1": "Un conversor de zonas horarias responde a una pregunta engañosamente complicada: cuando es una hora determinada en un lugar, ¿qué hora es en otro? El truco está en que la diferencia entre dos zonas no es fija. El horario de verano la desplaza una hora, las dos regiones suelen cambiar sus relojes en fines de semana distintos y algunas zonas están separadas por un número fraccionario de horas. Cada conversor de abajo utiliza datos oficiales de la IANA, así que el resultado es correcto en cualquier fecha — incluidas las semanas en torno a un cambio de hora, cuando los cálculos manuales suelen fallar.",
-      "intro2": "Cada página de conversor incluye una tabla completa hora por hora para el día actual, el desfase en vivo entre las dos zonas y notas sobre cuál de los lados observa el horario de verano. ¿Necesitas consultar una ciudad en lugar de una abreviatura? Explora el <world>reloj mundial</world>, o ve a <compare>Comparar</compare> para alinear más de dos lugares a la vez.",
+      "intro1": "Cada tabla muestra horas de ejemplo cada tres horas en la fecha actual de la zona de origen. Las notas indican si el resultado cae en el día anterior o siguiente.",
+      "intro2": "Usa el <world>reloj mundial</world> para ver la hora de una ciudad, <compare>Comparar</compare> para ver varios relojes o el <planner>planificador de reuniones</planner> para elegir otra fecha.",
       "listHeading": "Conversores"
     },
     "timeHub": {
@@ -364,7 +363,7 @@
       "tableHeading": "Tabla de conversión de {from} → {to}",
       "dayNext": "día siguiente",
       "dayPrev": "día anterior",
-      "crosslinks": "¿Necesitas una fecha concreta o un par diferente? Usa el globo interactivo y la pestaña <compare>Comparar</compare> para previsualizar cualquier momento, incluidas fechas futuras que crucen un límite del horario de verano. Para programar una llamada entre estas zonas, prueba el <planner>Planificador de reuniones</planner>.",
+      "crosslinks": "Consulta las horas actuales en <compare>Comparar</compare>. Para una fecha futura, elige el día en el <planner>planificador de reuniones</planner> y revisa la fecha y la hora locales.",
       "relatedHeading": "Convertidores relacionados",
       "wpDesc": "Convierte de {from} a {to}. {summary}",
       "faq1q": "¿Cuál es la diferencia horaria entre {from} y {to}?",
@@ -1204,7 +1203,10 @@
       "heading": "Conversor de zonas horarias",
       "description": "Explora y convierte zonas horarias en un globo interactivo, consulta horas locales y encuentra coincidencias para reuniones. Totalmente adaptado al horario de verano y con datos oficiales de IANA.",
       "compareCta": "Comparar zonas horarias",
-      "plannerCta": "Planificar una reunión"
+      "plannerCta": "Planificar una reunión",
+      "guideHeading": "Consulta la hora actual o una fecha concreta",
+      "guideLive": "Busca una ciudad o selecciona un lugar en el globo. Usa Comparar para ver varios relojes en directo. Las tablas muestran horas de ejemplo para la fecha actual de la zona de origen y señalan los cambios de día.",
+      "guideDate": "Crea una sesión en el planificador y añade cada ciudad con la opción rápida. Elige el día e introduce la hora en modo manual para la ciudad de origen. Las 20:00 del 15 de enero de 2026 en Nueva York corresponden a las 10:00 del 16 de enero en Tokio."
     },
     "tabBar": {
       "explore": "Explorar",

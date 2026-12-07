@@ -32,6 +32,7 @@ export default async function ConvertHubPage({ params }: { params: Promise<{ loc
               {t.rich("intro2", {
                 world: (c) => <Link href="/time" className={ui.link}>{c}</Link>,
                 compare: (c) => <Link href="/compare" className={ui.link}>{c}</Link>,
+                planner: (c) => <Link href="/planner" className={ui.link}>{c}</Link>,
               })}
             </p>
             <div className={ui.divider} />

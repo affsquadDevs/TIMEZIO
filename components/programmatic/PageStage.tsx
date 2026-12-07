@@ -11,7 +11,7 @@ import { Footer } from '@/components/layout/Footer';
 import { useAppStore, useSelectedLocation } from '@/store/useAppStore';
 import type { AppTab } from '@/types/domain';
 
-export type StageLocation = { lat: number; lng: number; label: string };
+export type StageLocation = { lat: number; lng: number; label: string; timezone?: string };
 export type StageInit = {
   tab: AppTab;
   mode: 'select' | 'compare' | 'planner';
@@ -39,7 +39,7 @@ export function PageStage({ init, children }: { init: StageInit; children: React
   useEffect(() => {
     const timer = setTimeout(() => {
       if (init.mode === 'compare') clearCompare();
-      const locs = init.locations.map((l) => pickLocationFromLatLng(l.lat, l.lng, 'search', l.label));
+      const locs = init.locations.map((l) => pickLocationFromLatLng(l.lat, l.lng, 'search', l.label, l.timezone));
       if (init.mode === 'compare') {
         locs.forEach((l) => addToCompare(l.id));
       } else if (init.mode === 'planner') {
