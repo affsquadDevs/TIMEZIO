@@ -46,7 +46,7 @@
     },
     "convertHub": {
       "title": "Conversores de zonas horarias populares",
-      "description": "Convierte la hora entre zonas al instante: PST a EST, UTC a EST, GMT a EST, CET a EST, IST a EST y más. Cada conversor tiene en cuenta el horario de verano y muestra una tabla completa hora por hora."
+      "description": "Tablas para las horas del Pacífico, del Este de EE. UU., de Europa Central, de India y UTC. Las notas indican si cambia la fecha."
     },
     "timeHub": {
       "title": "Hora actual en las principales ciudades del mundo",
@@ -66,7 +66,7 @@
     },
     "convert": {
       "title": "Conversor de hora de {from} a {to}",
-      "description": "Convierte {from} a {to} al instante con una tabla hora por hora y el desfase en vivo entre ambas zonas — compatible con DST y con datos oficiales IANA."
+      "description": "Convierte {from} a {to} con ejemplos cada tres horas y notas que indican si cambia la fecha."
     },
     "meeting": {
       "title": "Mejor hora de reunión: {a} ↔ {b}",
@@ -369,7 +369,7 @@
       "faq1q": "¿Cuál es la diferencia horaria entre {from} y {to}?",
       "faq1a": "Right now {to} ({toFull}) is {dir, select, same {the same time as} ahead {ahead of} other {behind}} {from} ({fromFull}). The difference is {absH, plural, =0 {zero hours} one {# hour} other {# hours}} and can shift by an hour when either zone enters or leaves daylight saving time.",
       "faq2q": "¿Cómo convierto de {from} a {to}?",
-      "faq2a": "Suma la hora de {from} a la diferencia de desfase. Por ejemplo, las {exampleFrom} de {from} son las {exampleTo} de {to}. La tabla completa hora por hora de esta página enumera cada conversión para la fecha actual.",
+      "faq2a": "En la fecha actual de la zona de origen, {exampleFrom} {from} equivale a {exampleTo} {to}. La tabla muestra ejemplos cada tres horas.",
       "faq3q": "¿{from} o {to} usan el horario de verano?",
       "faq3a": "{from} is currently {fromDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({fromOffset}), and {to} is {toDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({toOffset}). The converter uses official IANA data and adjusts automatically.",
       "faq4q": "¿Es preciso este convertidor de {from} a {to}?",
