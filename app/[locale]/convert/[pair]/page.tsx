@@ -17,6 +17,7 @@ import {
 } from '@/lib/timeData';
 import { SITE_URL, SITE_NAME, SITE_LOGO } from '@/lib/site';
 import { findCityBySlug } from '@/utils/cityMapper';
+import { defaultLocale } from '@/i18n/routing';
 
 export const revalidate = 1800;
 
@@ -43,6 +44,7 @@ export default async function ConvertPairPage({ params }: { params: Promise<Para
   const parts = offsetDiffParts(from.zone, to.zone);
   const url = `${SITE_URL}/convert/${pair}`;
 
+  const workedExample = locale === defaultLocale ? workedExamples[pair] : undefined;
   const heading = t('h1', { from: from.label, to: to.label });
   const summary = t('diffSummary', { dir: parts.dir, h: parts.h, m: parts.m, from: from.label, to: to.label });
   const example = table[3]; // the 9:00 row (hours = [0,3,6,9,...])
@@ -78,8 +80,8 @@ export default async function ConvertPairPage({ params }: { params: Promise<Para
     tab: 'compare' as const,
     mode: 'compare' as const,
     locations: [
-      { lat: fromCity.lat, lng: fromCity.lng, label: from.label },
-      { lat: toCity.lat, lng: toCity.lng, label: to.label },
+      { lat: fromCity.lat, lng: fromCity.lng, label: from.label, timezone: from.zone },
+      { lat: toCity.lat, lng: toCity.lng, label: to.label, timezone: to.zone },
     ],
     focus: { lat: (fromCity.lat + toCity.lat) / 2, lng: (fromCity.lng + toCity.lng) / 2, altitude: 2.5 },
   };
@@ -136,6 +138,15 @@ export default async function ConvertPairPage({ params }: { params: Promise<Para
                     </tbody>
                   </table>
                 </div>
+
+                {workedExample && (
+                  <section style={{ marginTop: '22px' }}>
+                    <h2 className={ui.title} style={{ fontSize: '18px', marginBottom: '8px' }}>
+                      {workedExample.heading}
+                    </h2>
+                    <p style={{ color: 'var(--text-secondary)', lineHeight: 1.7 }}>{workedExample.body}</p>
+                  </section>
+                )}
 
                 <p style={{ color: 'var(--text-secondary)', lineHeight: 1.7, marginTop: '16px' }}>
                   {t.rich('crosslinks', {
@@ -198,3 +209,26 @@ function cityForZone(zone: string): { lat: number; lng: number } {
   };
   return map[zone] ?? { lat: 0, lng: 0 };
 }
+
+const workedExamples: Record<string, { heading: string; body: string }> = {
+  'pst-to-est': {
+    heading: 'When a Pacific evening becomes the next day in New York',
+    body: 'A deadline at 22:00 in Los Angeles on 15 January 2026 falls at 01:00 on 16 January in New York. Use the New York date if you are staffing the handoff there. This page follows Los Angeles and New York local time, so the summer table uses PDT and EDT offsets even though the page is labeled PST to EST.',
+  },
+  'utc-to-est': {
+    heading: 'Match a UTC log entry to the New York workday',
+    body: 'A log stamped 00:30 UTC on 16 January 2026 belongs to 19:30 on 15 January in New York. A log stamped 00:30 UTC on 16 July 2026 belongs to 20:30 on 15 July. UTC stays fixed while New York changes offsets. For these conversions, a clock time labeled GMT gives the same result as UTC.',
+  },
+  'utc-to-pst': {
+    heading: 'Find the local date of a UTC timestamp',
+    body: 'At 07:30 UTC on 16 January 2026, it is still 23:30 on 15 January in Los Angeles. At 07:30 UTC on 16 July 2026, it is 00:30 on 16 July. When grouping events by Pacific calendar day, carry the date through the conversion as well as the hour.',
+  },
+  'cet-to-est': {
+    heading: 'Check the March gap between clock changes',
+    body: 'At 15:00 in Paris on 2 March 2026, it is 09:00 in New York. At 15:00 in Paris on 16 March, it is 10:00 in New York because the US clock change has already happened and the Paris change is still ahead. Use the meeting date if you are checking a weekly Paris–New York call.',
+  },
+  'ist-to-est': {
+    heading: 'Carry the half-hour through the conversion',
+    body: 'At 19:30 in Kolkata on 15 January 2026, it is 09:00 in New York. At the same Kolkata time on 15 July, it is 10:00 in New York. Kolkata stays at UTC+05:30 in both examples, so rounding the difference to whole hours would put either handoff 30 minutes off.',
+  },
+};

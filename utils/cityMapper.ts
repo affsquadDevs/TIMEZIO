@@ -15,8 +15,7 @@ const normalizeCitySlug = (slug: string): string => {
 
 // Extended city slug aliases (handle variations)
 const cityAliases: Record<string, string> = {
-  'san-francisco': 'los_angeles', // Same timezone as LA
-  'sf': 'los_angeles',
+  'sf': 'san_francisco',
   'la': 'los_angeles',
   'nyc': 'new_york',
   'ny': 'new_york',

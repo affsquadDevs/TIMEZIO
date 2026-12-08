@@ -46,7 +46,7 @@
     },
     "convertHub": {
       "title": "Convertisseurs de fuseaux horaires populaires",
-      "description": "Convertissez l'heure entre fuseaux instantanément : PST vers EST, UTC vers EST, GMT vers EST, CET vers EST, IST vers EST et plus encore. Chaque convertisseur tient compte de l'heure d'été et affiche un tableau heure par heure complet."
+      "description": "Tableaux de conversion pour les heures du Pacifique, de l’Est nord-américain, d’Europe centrale, d’Inde et UTC, avec les changements de jour."
     },
     "timeHub": {
       "title": "Heure actuelle dans les grandes villes du monde",
@@ -66,7 +66,7 @@
     },
     "convert": {
       "title": "Convertisseur d'heure {from} vers {to}",
-      "description": "Convertissez {from} en {to} instantanément avec un tableau heure par heure complet et le décalage en direct entre les deux zones — compatible DST, via les données officielles IANA."
+      "description": "Convertissez {from} en {to} avec des exemples toutes les trois heures et des indications de changement de jour."
     },
     "meeting": {
       "title": "Meilleur horaire de réunion : {a} ↔ {b}",
@@ -270,9 +270,8 @@
       ],
       "articleH2": "Comparer plusieurs villes à la fois",
       "articleParagraphs": [
-        "Ajoutez jusqu'à six villes et Timezio aligne leurs heures locales actuelles dans une seule vue. Désignez-en une comme « référence » et chaque autre ville affiche son écart par rapport à elle, ce qui vous permet de répondre d'un coup d'œil à des questions comme « quand il est 9h00 à Berlin, quelle heure est-il à New York et à Singapour ? ». Les décalages sont calculés à partir des données officielles IANA et se mettent à jour en temps réel, y compris les décalages d'une heure qui surviennent lorsqu'une région entre dans l'heure d'été ou en sort.",
-        "La comparaison est particulièrement utile lorsque l'écart n'est pas évident. De nombreuses paires de pays sont séparées par un nombre fractionnaire d'heures, et plusieurs changent d'heure des week-ends différents, de sorte que l'écart entre deux villes peut être de neuf heures un mois et de dix le suivant. Aligner les villes côte à côte permet de repérer ces cas limites avant qu'ils ne se transforment en appel manqué. Pour une date future, modifiez la date et la comparaison se recalcule avec les règles d'heure d'été correctes pour ce jour-là.",
-        "Une fois l'écart confirmé, copiez le lien de partage pour envoyer la comparaison exacte à votre équipe, ou transférez le même ensemble de villes dans le Planificateur pour trouver un créneau de réunion qui convient à tous."
+        "Ajoutez jusqu’à six villes et choisissez une ville de référence. Le tableau indique les heures actuelles, les décalages UTC et les écarts par rapport à cette référence.",
+        "Copiez le lien pour partager les villes et la référence. Pour une réunion à venir, choisissez la date dans le planificateur."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Trouver une heure qui convient à tous",
       "articleParagraphs": [
-        "Ajoutez chaque participant par ville, définissez ses heures de travail, et le planificateur superpose tous les emplois du temps pour faire ressortir les fenêtres où chacun est disponible. Au lieu de jongler mentalement avec les décalages, vous obtenez une liste classée de créneaux qui tombent dans la journée de travail de chaque personne, les heures matinales et nocturnes étant dépriorisées afin que personne n'ait à prendre un appel à 6 heures du matin. Chaque calcul tient compte de l'heure d'été, de sorte qu'un créneau qui convient cette semaine convient toujours après qu'une région a changé d'heure.",
-        "Le planificateur est conçu pour les équipes réparties, les appels clients à travers les continents et les retrouvailles avec des amis ou de la famille à l'étranger. Définissez une durée de réunion, choisissez une date et ajustez les heures de chaque participant s'il travaille selon un horaire inhabituel. Vous pouvez aussi élargir la recherche lorsqu'il n'y a pas de chevauchement net — une situation courante pour les paires séparées de dix heures ou plus, où quelqu'un doit prendre un créneau extrême. Pour les invitations Google Calendar et les liens Meet, connectez votre compte dans le planificateur et confirmez un créneau.",
-        "Vous connaissez déjà les deux villes ? Les pages prédéfinies des meilleurs créneaux de réunion affichent le chevauchement pour les paires populaires, sans aucune configuration."
+        "Créez une session dans le planificateur et ajoutez chaque ville avec l’ajout rapide. Vérifiez les horaires de travail, puis choisissez la date et la durée. La recherche automatique affiche les créneaux communs.",
+        "Utilisez le mode manuel pour vérifier une heure proposée. Pour une réunion récurrente, vérifiez chaque date proche d’un changement d’heure.",
+        "Si aucun créneau ne convient, vérifiez la date, la durée et les horaires. Avant d’envoyer l’invitation, vérifiez également la date locale de chaque participant."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Convertisseurs de fuseaux horaires populaires",
-      "intro1": "Un convertisseur de fuseaux horaires répond à une question faussement délicate : lorsqu'il est une certaine heure quelque part, quelle heure est-il ailleurs ? Le piège, c'est que l'écart entre deux fuseaux n'est pas fixe. L'heure d'été le décale d'une heure, les deux régions changent souvent d'heure des week-ends différents, et certains fuseaux sont séparés d'un nombre fractionnaire d'heures. Chaque convertisseur ci-dessous utilise les données officielles IANA, de sorte que le résultat est exact à n'importe quelle date — y compris les semaines entourant un changement d'heure, où le calcul manuel se trompe généralement.",
-      "intro2": "Chaque page de convertisseur comprend un tableau complet heure par heure pour la journée en cours, le décalage en direct entre les deux fuseaux et des notes indiquant quel côté observe l'heure d'été. Besoin de vérifier une ville plutôt qu'une abréviation ? Parcourez l'<world>horloge mondiale</world>, ou accédez à <compare>Comparer</compare> pour aligner plus de deux lieux à la fois.",
+      "intro1": "Chaque tableau donne des exemples toutes les trois heures pour la date actuelle du fuseau de départ. Le tableau indique si le résultat tombe la veille ou le lendemain.",
+      "intro2": "Utilisez l’<world>horloge mondiale</world> pour une ville, <compare>Comparer</compare> pour plusieurs horloges ou le <planner>planificateur de réunions</planner> pour une autre date.",
       "listHeading": "Convertisseurs"
     },
     "timeHub": {
@@ -364,13 +363,13 @@
       "tableHeading": "Tableau de conversion {from} → {to}",
       "dayNext": "jour suivant",
       "dayPrev": "jour précédent",
-      "crosslinks": "Besoin d'une date précise ou d'une autre paire ? Utilisez le globe interactif et l'onglet <compare>Comparer</compare> pour prévisualiser n'importe quel moment, y compris les dates futures qui franchissent une transition d'heure d'été. Pour planifier un appel entre ces fuseaux, essayez le <planner>Planificateur de réunions</planner>.",
+      "crosslinks": "Consultez les heures actuelles dans <compare>Comparer</compare>. Pour une date à venir, choisissez le jour dans le <planner>planificateur de réunions</planner> et vérifiez la date et l’heure locales.",
       "relatedHeading": "Convertisseurs associés",
       "wpDesc": "Convertir {from} en {to}. {summary}",
       "faq1q": "Quelle est la différence d'heure entre {from} et {to} ?",
       "faq1a": "Right now {to} ({toFull}) is {dir, select, same {the same time as} ahead {ahead of} other {behind}} {from} ({fromFull}). The difference is {absH, plural, =0 {zero hours} one {# hour} other {# hours}} and can shift by an hour when either zone enters or leaves daylight saving time.",
       "faq2q": "Comment convertir {from} en {to} ?",
-      "faq2a": "Ajoutez à l'heure {from} la différence de décalage. Par exemple, {exampleFrom} {from} correspond à {exampleTo} {to}. Le tableau complet heure par heure de cette page indique chaque conversion pour la date du jour.",
+      "faq2a": "À la date actuelle du fuseau de départ, {exampleFrom} {from} correspond à {exampleTo} {to}. Le tableau donne des exemples toutes les trois heures.",
       "faq3q": "{from} ou {to} utilisent-ils l'heure d'été ?",
       "faq3a": "{from} is currently {fromDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({fromOffset}), and {to} is {toDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({toOffset}). The converter uses official IANA data and adjusts automatically.",
       "faq4q": "Ce convertisseur {from} vers {to} est-il précis ?",
@@ -1204,7 +1203,10 @@
       "heading": "Convertisseur de fuseaux horaires",
       "description": "Explorez et convertissez les fuseaux horaires sur un globe interactif, vérifiez les heures locales et trouvez des créneaux communs pour vos réunions. Entièrement compatible avec l'heure d'été et alimenté par les données officielles IANA.",
       "compareCta": "Comparer les fuseaux horaires",
-      "plannerCta": "Planifier une réunion"
+      "plannerCta": "Planifier une réunion",
+      "guideHeading": "Vérifier l’heure actuelle ou celle d’une date précise",
+      "guideLive": "Recherchez une ville ou choisissez un lieu sur le globe. Passez à Comparer pour voir plusieurs horloges en direct. Les tableaux donnent des exemples pour la date actuelle du fuseau de départ et signalent les changements de jour.",
+      "guideDate": "Créez une session dans le planificateur et ajoutez chaque ville avec l’ajout rapide. Choisissez la date, puis saisissez l’heure de la ville de départ en mode manuel. À 20 h le 15 janvier 2026 à New York, il est 10 h le 16 janvier à Tokyo."
     },
     "tabBar": {
       "explore": "Explorer",

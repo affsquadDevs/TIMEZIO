@@ -46,7 +46,7 @@
     },
     "convertHub": {
       "title": "Oblíbené převodníky časových pásem",
-      "description": "Převádějte čas mezi pásmy okamžitě: PST na EST, UTC na EST, GMT na EST, CET na EST, IST na EST a další. Každý převodník zohledňuje letní čas a zobrazuje úplnou tabulku hodinu po hodině."
+      "description": "Převodní tabulky pro pacifický, východoamerický, středoevropský a indický čas a UTC. Poznámky označují změnu dne."
     },
     "timeHub": {
       "title": "Aktuální čas ve velkých městech po celém světě",
@@ -66,7 +66,7 @@
     },
     "convert": {
       "title": "Převodník času {from} na {to}",
-      "description": "Převeďte {from} na {to} okamžitě s úplnou hodinovou tabulkou a živým posunem mezi oběma pásmy — s podporou DST a oficiálními daty časových pásem IANA."
+      "description": "Převeďte {from} na {to} s příklady po třech hodinách a poznámkami ke změně dne."
     },
     "meeting": {
       "title": "Nejlepší čas na schůzku: {a} ↔ {b}",
@@ -270,9 +270,8 @@
       ],
       "articleH2": "Porovnejte několik měst najednou",
       "articleParagraphs": [
-        "Přidejte až šest měst a Timezio seřadí jejich aktuální místní časy do jednoho přehledu. Jedno vyberte jako „základní“ a každé další město zobrazí svůj rozdíl vůči němu, takže můžete na první pohled odpovědět na otázky jako „když je v Berlíně 9:00, kolik je v New Yorku a Singapuru?“. Posuny se počítají z oficiálních dat IANA a aktualizují se v reálném čase, včetně hodinových posunů, ke kterým dochází, když region přechází na letní čas nebo z něj.",
-        "Porovnávání je nejužitečnější, když rozdíl není zřejmý. Mnoho dvojic zemí dělí necelý počet hodin a několik z nich mění své hodiny v různé víkendy, takže rozdíl mezi dvěma městy může být jeden měsíc devět hodin a další deset. Seřazení měst vedle sebe odhalí tyto hraniční případy dříve, než se z nich stane zmeškaný hovor. Pro budoucí datum změňte datum a porovnání se přepočítá se správnými pravidly letního času pro daný den.",
-        "Jakmile rozdíl potvrdíte, zkopírujte odkaz pro sdílení a pošlete týmu přesné porovnání, nebo přesuňte stejnou sadu měst do Plánovače a najděte termín schůzky, který vyhovuje všem."
+        "Přidejte až šest měst a vyberte referenční město. Tabulka ukazuje aktuální časy, posuny vůči UTC a rozdíly oproti referenčnímu městu.",
+        "Zkopírujte odkaz a sdílejte města i referenční město. Pro budoucí schůzku vyberte datum v plánovači."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Najděte čas, který vyhovuje všem",
       "articleParagraphs": [
-        "Přidejte každého účastníka podle města, nastavte jeho pracovní dobu a plánovač překryje všechny rozvrhy, aby odhalil okna, kdy jsou všichni k dispozici. Místo abyste v hlavě žonglovali s posuny, dostanete seřazený seznam termínů, které spadají do pracovního dne každého účastníka, přičemž brzké ranní a pozdní noční časy mají nižší prioritu, aby nikdo nemusel mít hovor v 6 ráno. Každý výpočet zohledňuje letní čas, takže termín, který funguje tento týden, bude fungovat i poté, co region změní své hodiny.",
-        "Plánovač je vytvořen pro rozprostřené týmy, klientské hovory napříč kontinenty a setkávání s přáteli či rodinou v zahraničí. Nastavte délku schůzky, zvolte datum a upravte hodiny každého účastníka, pokud pracuje na neobvyklou směnu. Vyhledávání můžete také rozšířit, když neexistuje čistý překryv — častá situace u dvojic, které dělí deset či více hodin, kdy někdo musí přijmout hraniční termín. Pro pozvánky v Google Calendar a odkazy na Meet propojte svůj účet v plánovači a potvrďte termín.",
-        "Znáte už ta dvě města? Předpřipravené stránky s nejlepším časem schůzky zobrazují překryv pro oblíbené dvojice bez jakéhokoli nastavování."
+        "Vytvořte relaci v plánovači a přidejte každé město pomocí rychlého přidání. Ověřte pracovní dobu a nastavte datum a délku schůzky. Automatické vyhledávání ukáže společné časy.",
+        "Navržený čas ověřte v ručním režimu. U pravidelných schůzek ověřte každý termín v období změny času.",
+        "Pokud žádný termín nevyhovuje, ověřte datum, délku schůzky a pracovní dobu. Před odesláním pozvánky ověřte také místní datum každého účastníka."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Oblíbené převodníky časových pásem",
-      "intro1": "Převodník časových pásem odpovídá na zdánlivě záludnou otázku: když je v jednom místě daný čas, kolik je jinde? Háček je v tom, že rozdíl mezi dvěma pásmy není neměnný. Letní čas jej posune o hodinu, dva regiony často mění své hodiny v různé víkendy a některá pásma dělí necelý počet hodin. Každý převodník níže používá oficiální data IANA, takže výsledek je správný k libovolnému datu — včetně týdnů kolem změny času, kdy ruční počítání obvykle selhává.",
-      "intro2": "Každá stránka převodníku obsahuje úplnou tabulku po hodinách pro aktuální den, živý posun mezi oběma pásmy a poznámky k tomu, na které straně platí letní čas. Potřebujete zkontrolovat město místo zkratky? Projděte si <world>světový čas</world>, nebo přejděte na <compare>Porovnat</compare> a seřaďte více než dvě místa najednou.",
+      "intro1": "Každá tabulka ukazuje příklady po třech hodinách pro aktuální datum ve výchozím pásmu. Poznámky označují, zda výsledek připadá na předchozí nebo následující den.",
+      "intro2": "Pro jedno město použijte <world>světové hodiny</world>, pro více měst režim <compare>Porovnat</compare> a pro jiné datum <planner>plánovač schůzek</planner>.",
       "listHeading": "Převodníky"
     },
     "timeHub": {
@@ -364,13 +363,13 @@
       "tableHeading": "Převodní tabulka {from} → {to}",
       "dayNext": "následující den",
       "dayPrev": "předchozí den",
-      "crosslinks": "Potřebujete konkrétní datum nebo jinou dvojici? Pomocí interaktivního glóbu a karty <compare>Porovnání</compare> si zobrazte libovolný okamžik, včetně budoucích dat, která přecházejí přes hranici letního času. Pro naplánování hovoru mezi těmito pásmy vyzkoušejte <planner>Plánovač schůzek</planner>.",
+      "crosslinks": "Aktuální časy najdete v režimu <compare>Porovnat</compare>. Pro budoucí termín vyberte den v <planner>plánovači schůzek</planner> a ověřte místní datum i čas.",
       "relatedHeading": "Související převodníky",
       "wpDesc": "Převeďte {from} na {to}. {summary}",
       "faq1q": "Jaký je časový rozdíl mezi {from} a {to}?",
       "faq1a": "Right now {to} ({toFull}) is {dir, select, same {the same time as} ahead {ahead of} other {behind}} {from} ({fromFull}). The difference is {absH, plural, =0 {zero hours} one {# hour} other {# hours}} and can shift by an hour when either zone enters or leaves daylight saving time.",
       "faq2q": "Jak převedu {from} na {to}?",
-      "faq2a": "K času {from} přičtěte rozdíl posunů. Například {exampleFrom} {from} je {exampleTo} {to}. Úplná hodinová tabulka na této stránce uvádí každý převod pro aktuální datum.",
+      "faq2a": "Pro dnešní datum ve výchozím pásmu odpovídá {exampleFrom} {from} času {exampleTo} {to}. Tabulka ukazuje příklady po třech hodinách.",
       "faq3q": "Používá {from} nebo {to} letní čas?",
       "faq3a": "{from} is currently {fromDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({fromOffset}), and {to} is {toDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({toOffset}). The converter uses official IANA data and adjusts automatically.",
       "faq4q": "Je tento převodník z {from} na {to} přesný?",
@@ -1204,7 +1203,10 @@
       "heading": "Převodník časových pásem",
       "description": "Prozkoumávejte a převádějte časová pásma na interaktivním glóbu, kontrolujte místní časy a hledejte společné okno pro schůzky. Plně zohledňuje letní čas a využívá oficiální data IANA.",
       "compareCta": "Porovnat časová pásma",
-      "plannerCta": "Naplánovat schůzku"
+      "plannerCta": "Naplánovat schůzku",
+      "guideHeading": "Zjistěte čas nyní nebo pro určitý den",
+      "guideLive": "Vyhledejte město nebo zvolte místo na globusu. V režimu Porovnat uvidíte vedle sebe několik aktuálních časů. Převodní tabulky uvádějí příklady pro aktuální datum ve výchozím pásmu a označují změnu dne.",
+      "guideDate": "Vytvořte relaci v plánovači a přidejte každé město pomocí rychlého přidání. Vyberte datum a v ručním režimu zadejte čas ve výchozím městě. Když je v New Yorku 15. ledna 2026 ve 20:00, v Tokiu je 16. ledna v 10:00."
     },
     "tabBar": {
       "explore": "Prozkoumat",

@@ -310,8 +310,8 @@ export function createManualTimeSlot(
     const baseLocation = locationsById[baseParticipant.locationId];
     if (!baseLocation) return null;
 
-    // Create DateTime in base participant's timezone
-    const localStart = dateObj.setZone(baseLocation.tz).set({ hour, minute, second: 0, millisecond: 0 });
+    // Interpret the selected calendar date and time in the base participant's zone.
+    const localStart = DateTime.fromISO(date, { zone: baseLocation.tz }).set({ hour, minute });
     if (!localStart.isValid) return null;
 
     startUtc = localStart.toUTC();

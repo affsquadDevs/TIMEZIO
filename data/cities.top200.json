@@ -23,6 +23,7 @@
 
   { "id": "new_york", "label": "New York, US", "lat": 40.7128, "lng": -74.006, "tz": "America/New_York" },
   { "id": "los_angeles", "label": "Los Angeles, US", "lat": 34.0522, "lng": -118.2437, "tz": "America/Los_Angeles" },
+  { "id": "san_francisco", "label": "San Francisco, US", "lat": 37.77, "lng": -122.43, "tz": "America/Los_Angeles" },
   { "id": "chicago", "label": "Chicago, US", "lat": 41.8781, "lng": -87.6298, "tz": "America/Chicago" },
   { "id": "toronto", "label": "Toronto, CA", "lat": 43.6532, "lng": -79.3832, "tz": "America/Toronto" },
   { "id": "vancouver", "label": "Vancouver, CA", "lat": 49.2827, "lng": -123.1207, "tz": "America/Vancouver" },

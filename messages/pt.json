@@ -46,7 +46,7 @@
     },
     "convertHub": {
       "title": "Conversores de fusos horários populares",
-      "description": "Converta horas entre fusos num instante: PST para EST, UTC para EST, GMT para EST, CET para EST, IST para EST e muito mais. Cada conversor tem em conta o horário de verão e mostra uma tabela hora a hora completa."
+      "description": "Tabelas para o horário do Pacífico, do leste dos EUA, da Europa Central, da Índia e UTC, com indicações de mudança de dia."
     },
     "timeHub": {
       "title": "Hora atual nas principais cidades do mundo",
@@ -66,7 +66,7 @@
     },
     "convert": {
       "title": "Conversor de horas {from} para {to}",
-      "description": "Converta {from} para {to} num instante, com uma tabela hora a hora e o desvio ao vivo entre os dois fusos — consciente do DST, usando dados oficiais de fusos IANA."
+      "description": "Converta {from} em {to} com exemplos de três em três horas e notas sobre mudanças de dia."
     },
     "meeting": {
       "title": "Melhor hora de reunião: {a} ↔ {b}",
@@ -270,9 +270,8 @@
       ],
       "articleH2": "Compare várias cidades ao mesmo tempo",
       "articleParagraphs": [
-        "Adicione até seis cidades e o Timezio alinha as suas horas locais atuais numa única vista. Escolha uma como «base» e todas as outras cidades mostram a sua diferença em relação a ela, para que possa responder a perguntas como «quando são 9:00 em Berlim, que horas são em Nova Iorque e Singapura?» num relance. Os desfasamentos são calculados a partir dos dados oficiais da IANA e atualizam-se em tempo real, incluindo as mudanças de uma hora que ocorrem quando uma região entra ou sai do horário de verão.",
-        "Comparar é mais útil quando a diferença não é óbvia. Muitos pares de países ficam a um número fracionário de horas de distância, e vários mudam os relógios em fins de semana diferentes, pelo que o intervalo entre duas cidades pode ser de nove horas num mês e de dez no seguinte. Alinhar as cidades lado a lado deteta esses casos extremos antes que se transformem numa chamada perdida. Para uma data futura, altere a data e a comparação recalcula com as regras de horário de verão corretas para esse dia.",
-        "Depois de confirmar a diferença, copie a ligação de partilha para enviar a comparação exata à sua equipa, ou transfira o mesmo conjunto de cidades para o Planeador para encontrar um horário de reunião que sirva a todos."
+        "Adicione até seis cidades e escolha uma cidade de referência. A tabela mostra as horas atuais, as diferenças em relação ao UTC e as diferenças em relação à cidade de referência.",
+        "Copie o link para compartilhar as cidades e a referência. Para uma reunião futura, escolha a data no planejador."
       ]
     },
     "planner": {
@@ -286,9 +285,9 @@
       ],
       "articleH2": "Encontre um horário que sirva a todos",
       "articleParagraphs": [
-        "Adicione cada participante por cidade, defina os seus horários de trabalho e o planeador sobrepõe todos os horários para revelar as janelas em que todos estão disponíveis. Em vez de calcular desfasamentos de cabeça, obtém uma lista ordenada de horários que se enquadram no dia de trabalho de cada pessoa, com as horas de madrugada e de noite despriorizadas para que ninguém tenha de atender uma chamada às 6 da manhã. Todos os cálculos têm em conta o horário de verão, por isso um horário que serve esta semana continua a servir depois de uma região mudar os relógios.",
-        "O planeador foi concebido para equipas distribuídas, chamadas com clientes entre continentes e conversas com amigos ou familiares no estrangeiro. Defina a duração de uma reunião, escolha uma data e ajuste os horários de cada participante caso trabalhe num turno invulgar. Também pode alargar a pesquisa quando não há uma sobreposição clara — uma situação comum em pares que estão a dez ou mais horas de distância, em que alguém tem de aceitar um horário extremo. Para convites do Google Calendar e ligações do Meet, ligue a sua conta no planeador e confirme um horário.",
-        "Já sabe quais são as duas cidades? As páginas pré-criadas de melhores horários de reunião mostram a sobreposição para pares populares sem qualquer configuração."
+        "Crie uma sessão no planejador e adicione cada cidade pela opção rápida. Confira os horários de trabalho e escolha a data e a duração. A busca automática encontra horários em comum.",
+        "Use o modo manual para conferir um horário proposto. Para uma reunião recorrente, confira cada data próxima a uma mudança de horário.",
+        "Se nenhum horário servir, confira a data, a duração e os horários de trabalho. Antes de enviar o convite, confira também a data local de cada participante."
       ]
     },
     "saved": {
@@ -303,8 +302,8 @@
     },
     "convertHub": {
       "title": "Conversores de Fusos Horários Populares",
-      "intro1": "Um conversor de fusos horários responde a uma pergunta enganadoramente complicada: quando é uma determinada hora num sítio, que horas são noutro? O problema é que o intervalo entre dois fusos não é fixo. O horário de verão desloca-o uma hora, as duas regiões mudam muitas vezes os relógios em fins de semana diferentes e alguns fusos ficam a um número fracionário de horas de distância. Cada conversor abaixo utiliza os dados oficiais da IANA, por isso o resultado está correto em qualquer data — incluindo nas semanas em torno de uma mudança de relógio, quando os cálculos manuais costumam falhar.",
-      "intro2": "Cada página de conversor inclui uma tabela completa hora a hora para o dia atual, o desfasamento em direto entre os dois fusos e notas sobre qual dos lados observa o horário de verão. Precisa de verificar uma cidade em vez de uma abreviatura? Consulte o <world>relógio mundial</world>, ou salte para <compare>Comparar</compare> para alinhar mais do que dois locais ao mesmo tempo.",
+      "intro1": "Cada tabela mostra exemplos de três em três horas para a data atual do fuso de origem. As notas indicam se o resultado cai no dia anterior ou no seguinte.",
+      "intro2": "Use o <world>relógio mundial</world> para uma cidade, <compare>Comparar</compare> para vários relógios ou o <planner>planejador de reuniões</planner> para outra data.",
       "listHeading": "Conversores"
     },
     "timeHub": {
@@ -364,13 +363,13 @@
       "tableHeading": "Tabela de conversão {from} → {to}",
       "dayNext": "dia seguinte",
       "dayPrev": "dia anterior",
-      "crosslinks": "Precisa de uma data específica ou de um par diferente? Utilize o globo interativo e o separador <compare>Comparar</compare> para pré-visualizar qualquer momento, incluindo datas futuras que cruzem uma transição do horário de verão. Para agendar uma chamada entre estes fusos, experimente o <planner>Planeador de Reuniões</planner>.",
+      "crosslinks": "Consulte as horas atuais em <compare>Comparar</compare>. Para uma data futura, escolha o dia no <planner>planejador de reuniões</planner> e confira a data e a hora locais.",
       "relatedHeading": "Conversores relacionados",
       "wpDesc": "Converta {from} para {to}. {summary}",
       "faq1q": "Qual é a diferença horária entre {from} e {to}?",
       "faq1a": "Right now {to} ({toFull}) is {dir, select, same {the same time as} ahead {ahead of} other {behind}} {from} ({fromFull}). The difference is {absH, plural, =0 {zero hours} one {# hour} other {# hours}} and can shift by an hour when either zone enters or leaves daylight saving time.",
       "faq2q": "Como converto {from} para {to}?",
-      "faq2a": "Some a hora de {from} à diferença de fuso. Por exemplo, {exampleFrom} {from} é {exampleTo} {to}. A tabela completa hora a hora nesta página lista cada conversão para a data atual.",
+      "faq2a": "Na data atual do fuso de origem, {exampleFrom} {from} corresponde a {exampleTo} {to}. A tabela mostra exemplos de três em três horas.",
       "faq3q": "{from} ou {to} usam o horário de verão?",
       "faq3a": "{from} is currently {fromDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({fromOffset}), and {to} is {toDst, select, yes {in a region that observes DST} other {on a fixed offset (no DST)}} ({toOffset}). The converter uses official IANA data and adjusts automatically.",
       "faq4q": "Este conversor de {from} para {to} é exato?",
@@ -1204,7 +1203,10 @@
       "heading": "Conversor de Fusos Horários",
       "description": "Explore e converta fusos horários num globo interativo, consulte horas locais e encontre sobreposições para reuniões. Totalmente compatível com a hora de verão e baseado em dados oficiais da IANA.",
       "compareCta": "Comparar fusos horários",
-      "plannerCta": "Planear uma reunião"
+      "plannerCta": "Planear uma reunião",
+      "guideHeading": "Confira a hora agora ou em uma data específica",
+      "guideLive": "Pesquise uma cidade ou escolha um local no globo. Use Comparar para ver vários relógios em tempo real. As tabelas mostram horários de exemplo para a data atual do fuso de origem e indicam mudanças de dia.",
+      "guideDate": "Crie uma sessão no planejador e adicione cada cidade pela opção rápida. Escolha a data e informe a hora da cidade de origem no modo manual. Às 20h de 15 de janeiro de 2026 em Nova York, são 10h de 16 de janeiro em Tóquio."
     },
     "tabBar": {
       "explore": "Explorar",

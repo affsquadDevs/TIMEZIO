@@ -2,7 +2,6 @@ export const popularConverters = [
   { slug: 'pst-to-est', label: 'PST to EST Converter' },
   { slug: 'utc-to-est', label: 'UTC to EST Converter' },
   { slug: 'utc-to-pst', label: 'UTC to PST Converter' },
-  { slug: 'gmt-to-est', label: 'GMT to EST Converter' },
   { slug: 'cet-to-est', label: 'CET to EST Converter' },
   { slug: 'ist-to-est', label: 'IST to EST Converter' },
 ];
