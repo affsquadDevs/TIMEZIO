@@ -7,6 +7,7 @@ import { PageStage } from '@/components/programmatic/PageStage';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { FaqList, faqJsonLd, type FaqItem } from '@/components/seo/FaqList';
 import { FactGrid } from '@/components/programmatic/FactGrid';
+import { getMeetingExample } from '@/data/meetingExamples';
 import { popularMeetings } from '@/data/seoLinks';
 import { parseMeetingPair } from '@/utils/cityMapper';
 import { buildMeetingOverlap, getZoneFacts, cityShortName, type City } from '@/lib/timeData';
@@ -36,6 +37,7 @@ export default async function MeetingPairPage({ params }: { params: Promise<Para
   const overlap = buildMeetingOverlap(cityA.tz, cityB.tz, locale);
   const url = `${SITE_URL}/meeting/${pair}`;
   const heading = t('h1', { a: nameA, b: nameB });
+  const example = locale === 'en' ? getMeetingExample(pair) : undefined;
 
   const overlapArgs = {
     hasOverlap: overlap.hasOverlap ? 'yes' : 'no',
@@ -97,7 +99,7 @@ export default async function MeetingPairPage({ params }: { params: Promise<Para
                   {heading}
                 </h1>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '16px', lineHeight: 1.6 }}>
-                  {overlapSentence} {t('introTail')}
+                  {overlapSentence} {t('introTail', { a: nameA })}
                 </p>
 
                 <FactGrid
@@ -143,6 +145,19 @@ export default async function MeetingPairPage({ params }: { params: Promise<Para
                     compare: (c) => <Link href="/compare" className={ui.link}>{c}</Link>,
                   })}
                 </p>
+
+                {example && (
+                  <section aria-labelledby="meeting-example">
+                    <h2 id="meeting-example" className={ui.title} style={{ fontSize: '18px', margin: '22px 0 10px' }}>
+                      {example.heading}
+                    </h2>
+                    {example.paragraphs.map((paragraph) => (
+                      <p key={paragraph} style={{ color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: '10px' }}>
+                        {paragraph}
+                      </p>
+                    ))}
+                  </section>
+                )}
 
                 <div className={ui.divider} />
                 <h2 className={ui.title} style={{ fontSize: '18px', marginBottom: '12px' }}>
